@@ -1,0 +1,85 @@
+{
+  "name": "artisan-jewel-store",
+  "version": "1.0.0",
+  "description": "Premium handmade jewellery e-commerce platform",
+  "main": "assets/js/main.js",
+  "scripts": {
+    "dev": "live-server --port=3000 --entry-file=index.html",
+    "build": "echo 'Build process would run here'",
+    "test": "echo 'No tests specified yet' && exit 0",
+    "test:watch": "echo 'Test watch mode' && npm test",
+    "test:coverage": "echo 'Test coverage' && npm test",
+    "lighthouse": "lhci autorun",
+    "performance": "node scripts/performance-check.js",
+    "lint": "eslint assets/js/**/*.js --fix",
+    "lint:css": "stylelint \"**/*.css\" --fix",
+    "format": "prettier --write \"**/*.{html,js,json,css,md}\"",
+    "validate": "html-validator index.html",
+    "accessibility": "pa11y index.html --reporter html",
+    "optimize-images": "echo 'Image optimization would run here'",
+    "generate-sitemap": "echo 'Sitemap generation would run here'",
+    "deploy:staging": "echo 'Deploy to staging would run here'",
+    "deploy:prod": "echo 'Deploy to production would run here'",
+    "preview": "echo 'Preview build would run here'"
+  },
+  "keywords": [
+    "jewellery",
+    "ecommerce",
+    "handmade",
+    "premium",
+    "artisan",
+    "luxury"
+  ],
+  "author": "Artisan Jewel Store",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "stylelint": "^16.6.1",
+    "html-validator": "^7.0.1",
+    "pa11y": "^7.1.0",
+    "live-server": "^1.2.2",
+    "http-server": "^14.1.1",
+    "@lhci/cli": "^0.12.0"
+  },
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es2021": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+      "ecmaVersion": "latest",
+      "sourceType": "module"
+    },
+    "rules": {
+      "no-unused-vars": "warn",
+      "no-console": "warn"
+    }
+  },
+  "prettier": {
+    "semi": true,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "printWidth": 100,
+    "tabWidth": 2,
+    "useTabs": false
+  },
+  "stylelint": {
+    "extends": "stylelint-config-standard",
+    "rules": {
+      "at-rule-no-unknown": [
+        true,
+        {
+          "ignoreAtRules": ["apply", "tailwind", "layer"]
+        }
+      ]
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not IE 11"
+  ]
+}

@@ -1,0 +1,49 @@
+# Robots.txt for Artisan Jewel Store
+# Generated: 2024
+
+User-agent: *
+Allow: /
+
+# Allow search engines to crawl important pages
+Allow: /collections/
+Allow: /products/
+Allow: /about/
+Allow: /contact/
+
+# Disallow admin and system files
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.php$
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /cgi-bin/
+
+# Allow specific file types
+Allow: *.css
+Allow: *.js
+Allow: *.jpg
+Allow: *.jpeg
+Allow: *.png
+Allow: *.gif
+Allow: *.webp
+Allow: *.svg
+
+# Sitemap location
+Sitemap: https://artisanjewelstore.com/sitemap.xml
+
+# Crawl delay (be respectful to server)
+Crawl-delay: 1
+
+# Special rules for specific bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/images/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
